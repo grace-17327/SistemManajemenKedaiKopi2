@@ -1,0 +1,2 @@
+Transaksi diproses oleh Andi untuk produk Kopi Latte
+Data produk dan pelanggan disimpan.
