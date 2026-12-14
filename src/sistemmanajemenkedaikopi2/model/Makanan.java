@@ -1,4 +1,7 @@
+package sistemmanajemenkedaikopi2.model;
 
+
+import sistemmanajemenkedaikopi2.model.ProdukKopi;
 import java.io.Serializable;
 
 public class Makanan extends ProdukKopi implements DapatDinilai, DapatDipesan, Serializable {

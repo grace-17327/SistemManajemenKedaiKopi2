@@ -1,3 +1,5 @@
+package sistemmanajemenkedaikopi2.model;
+
 
 public class ProdukTidakDitemukanException extends Exception {
 

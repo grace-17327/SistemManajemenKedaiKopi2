@@ -1,3 +1,9 @@
+package sistemmanajemenkedaikopi2.model;
+
+
+import sistemmanajemenkedaikopi2.model.Pelanggan;
+import sistemmanajemenkedaikopi2.model.ProdukKopi;
+
 
 public class TransaksiKedai {
 

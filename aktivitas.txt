@@ -1,2 +1,3 @@
 Transaksi diproses oleh Andi untuk produk Kopi Latte
 Data produk dan pelanggan disimpan.
+Transaksi diproses oleh Budi untuk produk Kentang Goreng

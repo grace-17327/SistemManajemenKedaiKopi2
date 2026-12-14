@@ -1,3 +1,8 @@
+package sistemmanajemenkedaikopi2.model;
+
+
+import sistemmanajemenkedaikopi2.model.ProdukKopi;
+
 public class Kopi extends ProdukKopi implements DapatDinilai, DapatDipesan {
     private String ukuran;
     private String jenisBiji;

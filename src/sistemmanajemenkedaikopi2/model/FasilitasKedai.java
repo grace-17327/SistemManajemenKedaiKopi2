@@ -1,3 +1,5 @@
+package sistemmanajemenkedaikopi2.model;
+
 
 public class FasilitasKedai {
     private String namaFasilitas;

@@ -1,3 +1,5 @@
+package sistemmanajemenkedaikopi2.view;
+
 import java.util.List;
 import java.util.Optional;
 import javafx.scene.control.Alert;
